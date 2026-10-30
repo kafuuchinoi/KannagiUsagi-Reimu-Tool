@@ -1,0 +1,11 @@
+{
+  "project": "UE4SS",
+  "version": "3.0.1",
+  "source": "https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v3.0.1",
+  "download": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v3.0.1/UE4SS_v3.0.1.zip",
+  "archive_sha256": "4b47d4bceddd2f561a4e395bfa00924ccfc945af576a2d0c613e6537846c57ec",
+  "dll_sha256": {
+    "UE4SS.dll": "8ac18fbffc1ef96b0662d4a2d537b3f224c26d65caaba7989a9404c566102b26",
+    "dwmapi.dll": "ce596412befa68c30b7f88f65beb77d9bdad55e9b96a276a5a9cf690c63f24bb"
+  }
+}

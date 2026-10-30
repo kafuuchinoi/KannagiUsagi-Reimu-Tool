@@ -1,0 +1,10 @@
+*.cs text eol=lf
+*.lua text eol=lf
+*.md text eol=lf
+*.ps1 text eol=crlf
+*.json text eol=lf
+*.txt text eol=lf
+*.manifest text eol=lf
+*.dll binary
+*.vrm binary
+*.jpg binary
